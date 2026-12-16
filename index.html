@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Sinh viên CNTT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Phần đầu trang & Thanh điều hướng -->
+    <header>
+        <h1>Dương Đức Anh </h1>
+        <p>Sinh viên năm nhất ngành Công nghệ thông tin</p>
+        <nav>
+            <a href="#gioi-thieu">Giới thiệu</a>
+            <a href="#ky-nang">Kỹ năng</a>
+            <a href="#hoc-tap">Quá trình học tập</a>
+            <a href="#lien-he">Liên hệ</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- 1. Đoạn văn & Hình ảnh có thuộc tính alt -->
+        <section id="gioi-thieu" class="card">
+            <h2>Về bản thân</h2>
+            <div class="profile-box">
+                <img src="avatar.jpg" alt="Ảnh chân dung giới thiệu bản thân của Nguyễn Minh Khang" class="avatar">
+                <div>
+                    <p>Xin chào! Mình hiện là sinh viên chuyên ngành Công nghệ thông tin. Mình yêu thích lập trình, tìm hiểu cấu trúc dữ liệu, giải thuật và xây dựng các ứng dụng web hữu ích phục vụ học tập.</p>
+                    <p>Mục tiêu trong năm học này của mình là nắm vững nền tảng lập trình C/C++, thiết kế giao diện web chuẩn HTML5/CSS3 và quản lý mã nguồn thành thạo trên <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Danh sách -->
+        <section id="ky-nang" class="card">
+            <h2>Kỹ năng & Sở thích</h2>
+            <ul>
+                <li><strong>Ngôn ngữ lập trình:</strong> C, C++, JavaScript cơ bản</li>
+                <li><strong>Phát triển Web:</strong> HTML5, CSS3, thiết kế giao diện tương thích thiết bị di động</li>
+                <li><strong>Công cụ hỗ trợ:</strong> Visual Studio Code, Git, GitHub, Draw.io</li>
+                <li><strong>Sở thích cá nhân:</strong> Đọc sách công nghệ, giải bài tập thuật toán và chơi thể thao</li>
+            </ul>
+        </section>
+
+        <!-- 3. Bảng -->
+        <section id="hoc-tap" class="card">
+            <h2>Mục tiêu & Kết quả học tập</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Giai đoạn</th>
+                            <th>Học phần / Lĩnh vực</th>
+                            <th>Sản phẩm thực hành</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Học kỳ 1</td>
+                            <td>Nhập môn ngành CNTT</td>
+                            <td>Xây dựng lưu đồ thuật toán & Trang web cá nhân</td>
+                        </tr>
+                        <tr>
+                            <td>Học kỳ 1</td>
+                            <td>Kỹ thuật lập trình C/C++</td>
+                            <td>Chương trình quản lý danh sách sinh viên bằng mảng & tệp</td>
+                        </tr>
+                        <tr>
+                            <td>Học kỳ 2</td>
+                            <td>Lập trình Web cơ bản</td>
+                            <td>Ứng dụng tính điểm trung bình học tập (HTML/CSS/JS)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 4. Biểu mẫu liên hệ đơn giản -->
+        <section id="lien-he" class="card">
+            <h2>Liên hệ với mình</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fullname">Họ và tên:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Nhập họ tên của bạn" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Địa chỉ Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Lời nhắn:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung cần trao đổi..." required></textarea>
+                </div>
+                <button type="submit">Gửi liên hệ</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Chân trang & Liên kết ngoài -->
+    <footer>
+        <p>&copy; 2026 Nguyễn Minh Khang | Kết nối qua <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Cá Nhân</a></p>
+    </footer>
+
+</body>
+</html>
